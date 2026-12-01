@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en" class="bfi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Harjasjot Singh &amp; Taranpreet Kaur | Wedding Invitation</title>
+<meta name="description" content="You are warmly invited to the wedding of Harjasjot Singh &amp; Taranpreet Kaur on 24 January 2027, Mohali.">
+<meta name="theme-color" content="#DCEAF8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&family=Pinyon+Script&family=Noto+Sans+Gurmukhi:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+/* ==========================================================================
+   BLUE FLORAL INVITATION — fully scoped under .bfi (html) / .bfi-* classes.
+   Nothing here touches the original invitation's styles.css or script.js.
+   ========================================================================== */
+.bfi{
+  --powder:#DCEAF8; --icy:#EEF5FC; --slate:#7D9DBF; --dusty:#526F91; --navy:#233B58;
+  --gold:#C5A15A; --gold-deep:#A98743; --white:#FAFCFF;
+  --serif:"Cormorant Garamond","Cormorant",Georgia,"Times New Roman",serif;
+  --script:"Pinyon Script","Snell Roundhand","Apple Chancery",cursive;
+  --sans:"Jost","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --pa:"Noto Sans Gurmukhi","Raavi","Gurmukhi MN",sans-serif;
+  --ease:cubic-bezier(.65,0,.25,1);
+  --gold-fill:linear-gradient(135deg,#C5A15A 0%,#B8944D 48%,#A98743 100%);
+  background:var(--icy); color:var(--navy); scroll-behavior:smooth;
+  -webkit-text-size-adjust:100%; scroll-padding-bottom:5rem;
+}
+.bfi *,.bfi *::before,.bfi *::after{box-sizing:border-box}
+.bfi body{margin:0;font-family:var(--sans);font-weight:400;line-height:1.6;overflow-x:hidden;min-height:100svh}
+.bfi.bfi-locked,.bfi.bfi-locked body{overflow:hidden;height:100%}
+.bfi h1,.bfi h2,.bfi h3,.bfi p,.bfi ul,.bfi ol{margin:0;padding:0}
+.bfi ul,.bfi ol{list-style:none}
+.bfi a{color:inherit}
+.bfi :focus-visible{outline:2px solid var(--dusty);outline-offset:3px;border-radius:2px}
+
+/* ---------- Monogram: assets/monogram-gold.png (transparent, pre-tinted champagne gold by tools/make_monogram.py).
+   Plain background-image, so it also works when this file is opened straight from disk. Hidden until the PNG exists. ---------- */
+.bfi .mono{display:none;aspect-ratio:var(--mono-ar,1);background:var(--mono-url) center/contain no-repeat}
+.bfi.mono-ok .mono{display:block}
+.bfi.mono-ok .gem{display:none}
+
+/* ---------- Fixed watercolour background (the real image, never stretched) ---------- */
+.bfi-bg{position:fixed;inset:0;z-index:-1;background:var(--icy) url("assets/blue-floral-plain.jpg") center top/cover no-repeat;pointer-events:none}
+.bfi-bg .h{display:none}
+@media (max-aspect-ratio:6/5){
+  /* portrait: one continuous texture; small copies of the artwork at the top corners keep the florals elegant (never stretched) */
+  .bfi-bg{background:var(--icy) url("assets/blue-floral-plain.jpg") center top/auto 100% no-repeat}
+  .bfi-bg::before,.bfi-bg::after{content:"";position:absolute;top:0;height:56%;width:50%;z-index:1;background:url("assets/blue-floral-plain.jpg") no-repeat;background-size:auto 100%;
+    -webkit-mask:linear-gradient(#000 68%,transparent),linear-gradient(90deg,#000 62%,transparent);-webkit-mask-composite:source-in;
+    mask:linear-gradient(#000 68%,transparent),linear-gradient(90deg,#000 62%,transparent);mask-composite:intersect}
+  .bfi-bg::before{left:0;background-position:left top}
+  .bfi-bg::after{right:0;background-position:right top;
+    -webkit-mask:linear-gradient(#000 68%,transparent),linear-gradient(270deg,#000 62%,transparent);-webkit-mask-composite:source-in;
+    mask:linear-gradient(#000 68%,transparent),linear-gradient(270deg,#000 62%,transparent);mask-composite:intersect}
+}
+@media (min-aspect-ratio:6/5){.bfi-bg .h{display:none}}
+
+/* ---------- Main page ---------- */
+.bfi-main{position:relative;max-width:100%;background:radial-gradient(ellipse 60% 55% at 50% 50%,rgba(250,252,255,.35),rgba(250,252,255,0) 100%)}
+.bfi-sec{position:relative;padding:clamp(6.5rem,14vh,8.5rem) 1.5rem clamp(3rem,7vh,5rem);display:flex;flex-direction:column;align-items:center;text-align:center}
+.bfi-sec>*{width:100%;max-width:34rem}
+.bfi-sec.wide>*{max-width:62rem}
+.bfi-welcome{min-height:100svh;justify-content:center;padding-top:clamp(7rem,16vh,9rem)}
+.bfi .eyebrow{font-family:var(--sans);font-weight:400;font-size:.78rem;letter-spacing:.22em;color:var(--dusty);text-transform:uppercase}
+.bfi .script{font-family:var(--script);font-size:clamp(1.9rem,6vw,2.6rem);color:var(--gold-deep);line-height:1.2}
+.bfi .serif-it{font-family:var(--serif);font-style:italic;font-size:clamp(1.15rem,3.6vw,1.4rem);color:var(--dusty)}
+.bfi .pa{font-family:var(--pa);color:var(--dusty);line-height:1.9}
+.bfi .h2{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,7.5vw,3.2rem);line-height:1.1;color:var(--navy);letter-spacing:.01em}
+
+.bfi .mono-sm{width:clamp(70px,18vw,92px);margin:0 auto 1.6rem}
+.bfi .welcome-grand{font-family:var(--serif);font-weight:500;font-size:clamp(1.5rem,5.6vw,2.1rem);line-height:1.25;margin:1.4rem auto .9rem}
+.bfi .welcome-text{font-family:var(--serif);font-size:clamp(1.1rem,3.6vw,1.3rem);line-height:1.65;color:var(--dusty);max-width:28rem;margin:0 auto 1.6rem}
+.bfi .person{font-family:var(--script);font-size:clamp(2.5rem,10.5vw,3.8rem);line-height:1.15;color:var(--navy);margin-top:.4rem}
+.bfi .parents{font-family:var(--sans);font-weight:300;font-size:.95rem;color:var(--dusty);max-width:22rem;margin:.2rem auto 0}
+.bfi .with{margin:.9rem 0 .2rem}
+
+/* dividers */
+.bfi-div{display:flex;align-items:center;justify-content:center;gap:1rem;width:min(22rem,80%);margin:2rem auto}
+.bfi-div::before,.bfi-div::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold))}
+.bfi-div::after{background:linear-gradient(270deg,transparent,var(--gold))}
+.bfi .gem{width:7px;height:7px;background:var(--gold);transform:rotate(45deg);flex:none}
+.bfi-div .mono{width:46px;flex:none}
+
+/* couple + countdown */
+.bfi .couple-names{display:grid;gap:.1rem;margin:1.2rem 0 1.6rem}
+.bfi .couple-names .person{font-size:clamp(2.7rem,12vw,4.6rem)}
+.bfi .couple-amp{font-family:var(--serif);font-style:italic;font-size:1.6rem;color:var(--gold-deep)}
+.bfi .cd{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;margin-top:1.6rem;border-top:1px solid rgba(197,161,90,.6);border-bottom:1px solid rgba(197,161,90,.6);padding:1.1rem 0}
+.bfi .cd div{display:grid;gap:.1rem}
+.bfi .cd b{font-family:var(--serif);font-weight:500;font-size:clamp(1.9rem,8vw,2.7rem);line-height:1;color:var(--navy);font-variant-numeric:tabular-nums}
+.bfi .cd span{font-size:.7rem;letter-spacing:.16em;color:var(--dusty);text-transform:uppercase}
+
+/* events: stationery entries */
+.bfi .events{display:grid;gap:clamp(3rem,8vh,4.5rem);margin-top:2.6rem}
+.bfi .ev{display:grid;gap:.5rem;justify-items:center}
+.bfi .ev-date{font-family:var(--serif);font-style:italic;font-size:clamp(1.15rem,3.8vw,1.35rem);color:var(--gold-deep)}
+.bfi .ev h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.7rem,6.4vw,2.35rem);line-height:1.15}
+.bfi .rows{width:100%;max-width:26rem;margin:.7rem 0 .4rem;display:grid;gap:.45rem}
+.bfi .rows li{display:flex;align-items:baseline;gap:.6rem;font-size:.98rem;text-align:left}
+.bfi .rows .lead{flex:1;border-bottom:1px dotted rgba(82,111,145,.55);transform:translateY(-.25em);min-width:.8rem}
+.bfi .rows .t{font-weight:500;color:var(--navy);white-space:nowrap}
+.bfi .venue{margin-top:.5rem;display:grid;gap:.15rem;justify-items:center}
+.bfi .venue em{font-family:var(--serif);color:var(--dusty);font-size:1.05rem}
+.bfi .venue b{font-family:var(--serif);font-weight:500;font-size:1.3rem}
+.bfi .venue span{font-weight:300;color:var(--dusty);font-size:.95rem}
+
+/* buttons */
+.bfi .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.55rem 1.5rem;font:500 .8rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--navy);background:rgba(250,252,255,.55);border:1px solid var(--gold);cursor:pointer;transition:background .35s,color .35s,border-color .35s;-webkit-tap-highlight-color:transparent}
+.bfi .btn.sm{margin-top:.8rem}
+@media (hover:hover){.bfi .btn:hover{background:var(--navy);color:var(--white);border-color:var(--navy)}}
+.bfi .btn:active{background:var(--navy);color:var(--white)}
+
+/* wedding day */
+.bfi .day-date{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--gold-deep);margin:.8rem 0 2rem}
+.bfi .timeline{display:grid;gap:1.3rem;position:relative}
+.bfi .timeline li{display:grid;gap:.1rem}
+.bfi .timeline b{font-family:var(--serif);font-weight:500;font-size:clamp(1.9rem,7vw,2.5rem);line-height:1;background:var(--gold-fill);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.bfi .timeline span{font-size:.95rem;letter-spacing:.06em;color:var(--navy)}
+.bfi .timeline li+li::before{content:"";display:block;width:1px;height:1.4rem;background:var(--gold);margin:0 auto .5rem;opacity:.7}
+.bfi .count-title{margin-top:3rem}
+
+/* family + rsvp */
+.bfi .fam-name{font-family:var(--serif);font-weight:500;font-size:clamp(1.5rem,5.6vw,2.1rem);line-height:1.25;margin:.9rem 0 .3rem}
+.bfi .fam-lines{font-weight:300;color:var(--dusty);white-space:pre-line}
+#bfiRsvpH{margin-top:3.2rem}
+.bfi .rsvp-names{display:grid;gap:.2rem;margin:1.4rem 0 1.8rem;font-family:var(--serif);font-size:1.4rem}
+.bfi .rsvp-phones{display:grid;gap:1.2rem}
+.bfi .ph{display:grid;gap:.2rem;justify-items:center}
+.bfi .ph .num{font-family:var(--serif);font-size:1.5rem;letter-spacing:.04em;color:var(--navy);font-variant-numeric:lining-nums}
+.bfi .ph .acts{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center}
+
+/* closing */
+.bfi-close{min-height:90svh;justify-content:center;padding-bottom:7rem}
+.bfi-close .mono-lg{width:clamp(130px,38vw,190px);margin:0 auto 1.8rem}
+.bfi .thanks{font-weight:400;font-family:var(--script);font-size:clamp(2.2rem,9vw,3.2rem);color:var(--navy);line-height:1.2;margin:.6rem 0 1.2rem}
+.bfi .wbcf{display:grid;gap:.2rem;font-family:var(--serif);font-size:1.35rem;margin-top:1rem}
+.bfi .wbcf small{font:400 .75rem var(--sans);letter-spacing:.22em;color:var(--dusty);text-transform:uppercase}
+.bfi .foot-date{margin-top:1.6rem;font-weight:300;color:var(--dusty);font-size:.95rem}
+
+/* bottom navigation + music */
+.bfi-nav{position:fixed;left:50%;bottom:max(.8rem,env(safe-area-inset-bottom));transform:translate(-50%,140%);z-index:20;display:flex;align-items:center;gap:.2rem;padding:.2rem .5rem;background:rgba(250,252,255,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(197,161,90,.7);max-width:calc(100vw - 1.2rem);transition:transform .8s var(--ease) .3s}
+.bfi.bfi-open .bfi-nav{transform:translate(-50%,0)}
+.bfi-nav a,.bfi-nav button{white-space:nowrap;min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;padding:0 .7rem;font:400 .8rem var(--sans);letter-spacing:.08em;color:var(--navy);text-decoration:none;background:none;border:0;cursor:pointer}
+@media (hover:hover){.bfi-nav a:hover,.bfi-nav button:hover{color:var(--gold-deep)}}
+.bfi-nav a[aria-current="true"]{color:var(--gold-deep);box-shadow:inset 0 -2px 0 var(--gold)}
+.bfi-nav .sep{display:none;width:1px;height:18px;background:rgba(197,161,90,.7)}
+.bfi-nav.has-music .sep{display:block}
+.bfi-nav #bfiMusic[hidden]{display:none}
+.bfi-nav #bfiMusic svg{display:block}
+.bfi-nav #bfiMusic[aria-pressed="false"] .on,.bfi-nav #bfiMusic[aria-pressed="true"] .off{display:none}
+@media (max-width:420px){.bfi-nav a{padding:0 .5rem;font-size:.75rem;letter-spacing:.04em}}
+
+/* mobile section rhythm */
+@media (max-width:600px){
+  #bfiRsvp{
+    padding-top:2.75rem;
+    padding-bottom:1rem;
+  }
+  #bfiRsvp .bfi-div{
+    margin:0 auto 1rem;
+  }
+  #bfiRsvp .fam-name{
+    margin-top:.65rem;
+  }
+  #bfiRsvpH{
+    margin-top:1.5rem;
+  }
+  #bfiRsvp .serif-it{
+    margin-top:.25rem;
+  }
+  #bfiRsvp .rsvp-names{
+    margin:.75rem 0 1rem;
+  }
+  #bfiRsvp .rsvp-phones{
+    gap:.65rem;
+  }
+  .bfi-sec{
+    padding:4.25rem 1.25rem 3.25rem;
+  }
+  .bfi-welcome{
+    padding:5.5rem 1.25rem 3.5rem;
+  }
+  .bfi-close{
+    min-height:0;
+    justify-content:flex-start;
+    padding-top:1.5rem;
+    padding-bottom:1rem;
+  }
+  .bfi-div{
+    margin:1.35rem auto;
+  }
+  .bfi .couple-names{
+    margin:1rem 0 1.25rem;
+  }
+  .bfi .cd{
+    margin-top:1.25rem;
+  }
+  .bfi .events{
+    gap:2.25rem;
+    margin-top:1.8rem;
+  }
+  .bfi .day-date{
+    margin:.6rem 0 1.35rem;
+  }
+  .bfi .timeline{
+    gap:1rem;
+  }
+  .bfi .count-title{
+    margin-top:2.25rem;
+  }
+  .bfi .rsvp-names{
+    margin:1.1rem 0 1.35rem;
+  }
+  .bfi .rsvp-phones{
+    gap:.9rem;
+  }
+  #bfiRsvp .bfi-rsvp-title,
+  #bfiRsvpH{
+    margin-top:1.5rem;
+  }
+  .bfi-close .mono-lg{
+    margin-bottom:1.35rem;
+  }
+  .bfi .wbcf{
+    margin-top:.75rem;
+  }
+  .bfi .foot-date{
+    margin-top:1.25rem;
+  }
+}
+
+/* scroll reveal: opacity only, restrained */
+.bfi .rv{opacity:0;transition:opacity 1.2s ease}
+.bfi .rv.in{opacity:1}
+.bfi:not(.bfi-js) .rv{opacity:1}
+
+/* ==========================================================================
+   INTRO: cover + palace gates
+   ========================================================================== */
+.bfi-gate{position:fixed;inset:0;z-index:100;perspective:1700px;perspective-origin:50% 50%;overflow:hidden;background:transparent}
+.bfi-gate[hidden]{display:none}
+.gate-panel{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;transform-style:preserve-3d;backface-visibility:hidden;will-change:transform;
+  transition:transform 1.9s var(--ease),filter 1.9s var(--ease)}
+.gate-panel.l{left:0;transform-origin:0 50%}
+.gate-panel.r{right:0;transform-origin:100% 50%}
+.gate-art{position:absolute;top:0;bottom:0;width:100vw;background:var(--icy) url("assets/blue-floral-plain.jpg") center top/cover no-repeat}
+.gate-panel.l .gate-art{left:0}
+.gate-panel.r .gate-art{right:0}
+@media (max-aspect-ratio:6/5){
+  /* both halves share the same centred texture (no seam); small floral copies sit at each top corner */
+  .gate-art{background:var(--icy) url("assets/blue-floral-plain.jpg") center top/auto 100% no-repeat}
+  .gate-art::before,.gate-art::after{content:"";position:absolute;top:0;height:56%;width:50%;background:url("assets/blue-floral-plain.jpg") no-repeat;background-size:auto 100%;
+    -webkit-mask:linear-gradient(#000 68%,transparent),linear-gradient(90deg,#000 62%,transparent);-webkit-mask-composite:source-in;
+    mask:linear-gradient(#000 68%,transparent),linear-gradient(90deg,#000 62%,transparent);mask-composite:intersect}
+  .gate-art::before{left:0;background-position:left top}
+  .gate-art::after{right:0;background-position:right top;
+    -webkit-mask:linear-gradient(#000 68%,transparent),linear-gradient(270deg,#000 62%,transparent);-webkit-mask-composite:source-in;
+    mask:linear-gradient(#000 68%,transparent),linear-gradient(270deg,#000 62%,transparent);mask-composite:intersect}
+}
+/* thin antique-gold frame, drawn per half so it adapts to any width */
+.gate-panel::before{content:"";position:absolute;inset:clamp(14px,2.6vmin,30px);border:1.5px solid var(--gold);opacity:.95;z-index:2;pointer-events:none}
+.gate-panel.l::before{border-right:0;right:0}
+.gate-panel.r::before{border-left:0;left:0}
+/* seam + depth shading on the opening edge */
+.gate-panel::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity 1.9s var(--ease)}
+.gate-panel.l::after{background:linear-gradient(90deg,rgba(35,59,88,0) 55%,rgba(35,59,88,.18))}
+.gate-panel.r::after{background:linear-gradient(270deg,rgba(35,59,88,0) 55%,rgba(35,59,88,.18))}
+.gate-panel.l{box-shadow:1px 0 0 rgba(197,161,90,.3)}
+.gate-panel.r{box-shadow:-1px 0 0 rgba(197,161,90,.3)}
+.bfi-gate.go .gate-panel::after{opacity:1}
+.bfi-gate.go .gate-panel.l{transform:rotateY(86deg) translateZ(0);filter:brightness(.9)}
+.bfi-gate.go .gate-panel.r{transform:rotateY(-86deg) translateZ(0);filter:brightness(.9)}
+.bfi-gate.go .gate-panel{transition-delay:.75s}
+.bfi-gate.go .gate-panel::after{transition-delay:.75s}
+
+/* centre seal where the gates meet */
+.gate-seal{position:absolute;left:50%;top:50%;width:clamp(86px,22vmin,150px);transform:translate(-50%,-50%) scale(.9);opacity:0;pointer-events:none;z-index:3;transition:opacity .8s ease,transform 1.2s var(--ease)}
+.gate-seal .mono{width:100%}
+.bfi-gate.go .gate-seal{opacity:1;transform:translate(-50%,-50%) scale(1);}
+.bfi-gate.go.parting .gate-seal{opacity:0;transform:translate(-50%,-50%) scale(1.15);transition:opacity .6s ease,transform .9s ease}
+
+/* cover content */
+.cover{position:absolute;inset:0;z-index:2;display:grid;grid-template-rows:auto 1fr auto;justify-items:center;text-align:center;
+  padding:clamp(34px,7vh,72px) 1.4rem clamp(34px,6.5vh,64px);transition:opacity .7s ease,transform .7s ease}
+.bfi-gate.go .cover{opacity:0;transform:translateY(-8px);pointer-events:none}
+.cover-top{display:grid;justify-items:center;gap:.5rem}
+.cover-top .mono{width:clamp(56px,11vh,96px)}
+.cover-top p{font-family:var(--serif);font-style:italic;font-size:clamp(1rem,2.4vh + .3rem,1.3rem);color:var(--dusty);letter-spacing:.04em}
+.cover-art{align-self:center;justify-self:center;min-height:0;height:100%;width:100%;display:flex;align-items:center;justify-content:center;padding:.6rem 0}
+.cover-art img{display:block;max-height:100%;max-width:min(70vw,500px);width:auto;height:auto;object-fit:contain}
+.cover-bottom{display:grid;justify-items:center;gap:.35rem;max-width:100%}
+.cover-names{font-family:var(--script);font-weight:400;color:var(--navy);line-height:1.08;font-size:clamp(2.1rem,min(10.5vw,6.4vh),4.1rem)}
+.cover-names span{display:block}
+.cover-names i{font-family:var(--serif);font-size:.5em;color:var(--gold-deep);display:block;line-height:1}
+.cover-date{font:400 clamp(.78rem,1.8vh + .1rem,.95rem)/1.4 var(--sans);letter-spacing:.3em;color:var(--dusty);margin:.3rem 0 .7rem}
+.cover-open{font:500 .82rem/1 var(--sans);letter-spacing:.24em;padding:1rem 2rem;min-height:50px;color:var(--navy);background:rgba(250,252,255,.6);border:1px solid var(--gold);cursor:pointer;transition:background .4s,color .4s,opacity .5s,transform .5s;-webkit-tap-highlight-color:transparent}
+@media (hover:hover){.cover-open:hover{background:var(--navy);color:var(--white);border-color:var(--navy)}}
+.cover-open:active{background:var(--navy);color:var(--white)}
+.bfi-gate.go .cover-open{opacity:0;transform:scale(.96)}
+
+@media (max-aspect-ratio:6/5){.cover{padding-top:clamp(40px,9.5vh,96px)}.cover-top p{max-width:13.5rem;text-wrap:balance}}
+/* desktop / landscape: names sit on one line, giving the couple more room */
+@media (min-aspect-ratio:6/5) and (min-height:521px){.cover-names{font-size:clamp(2.4rem,min(5.2vw,8.2vh),4.6rem)}.cover-names span{display:inline}.cover-names i{display:inline;margin:0 .3em}}
+/* short landscape phones: place art left, text right so nothing collides */
+@media (max-height:520px) and (orientation:landscape){
+  .cover{grid-template-columns:1fr 1fr;grid-template-rows:1fr;align-items:center;column-gap:1rem;padding:1.2rem 2.6rem}
+  .cover-top{display:none}
+  .cover-art{grid-column:1;padding:0}
+  .cover-art img{max-height:86%}
+  .cover-bottom{grid-column:2}
+  .cover-names{font-size:clamp(1.8rem,8vh,2.6rem)}
+}
+
+/* entrance of cover text (a single orchestrated moment) */
+.cover .fi{opacity:0;animation:bfiFade 1.6s ease forwards}
+.cover .d1{animation-delay:.3s}.cover .d2{animation-delay:.8s}.cover .d3{animation-delay:1.3s}.cover .d4{animation-delay:1.8s}
+@keyframes bfiFade{to{opacity:1}}
+
+/* ambient particles */
+.bfi-dust{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.bfi-dust i{position:absolute;bottom:-12px;border-radius:50%;background:radial-gradient(circle,rgba(197,161,90,.85),rgba(197,161,90,0) 70%);opacity:0;animation:bfiRise linear infinite}
+@keyframes bfiRise{0%{transform:translate3d(0,0,0);opacity:0}15%{opacity:.8}85%{opacity:.5}100%{transform:translate3d(var(--dx,20px),-105vh,0);opacity:0}}
+.bfi-gate.go .bfi-dust{opacity:0;transition:opacity .6s}
+
+/* main page arrival after the gates open */
+.bfi-main{transition:opacity 1.4s ease,transform 1.8s var(--ease)}
+.bfi.bfi-locked .bfi-main{opacity:.0;transform:scale(1.035)}
+.bfi.bfi-locked.bfi-reveal .bfi-main{opacity:1;transform:none}
+
+/* reduced motion */
+@media (prefers-reduced-motion:reduce){
+  .bfi{scroll-behavior:auto}
+  .bfi *,.bfi *::before,.bfi *::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .bfi-dust{display:none}
+  .bfi .rv{opacity:1}
+  .bfi-gate.go .gate-panel.l,.bfi-gate.go .gate-panel.r{transform:none;opacity:0}
+}
+.bfi .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.bfi .skip{position:fixed;left:.6rem;top:-4rem;z-index:200;background:var(--white);padding:.6rem 1rem;border:1px solid var(--gold);font:400 .85rem var(--sans);transition:top .2s}
+.bfi .skip:focus{top:.6rem}
+</style>
+</head>
+
+<body>
+<a class="skip" href="#bfiWelcome" id="bfiSkip">Skip to invitation</a>
+
+<!-- fixed watercolour background used after the intro -->
+<div class="bfi-bg" aria-hidden="true"><div class="h l"></div><div class="h r"></div></div>
+
+<!-- ================= INTRO: COVER + GATES ================= -->
+<div class="bfi-gate" id="bfiGate" role="region" aria-labelledby="bfiCoverNames">
+  <div class="gate-panel l"><div class="gate-art"></div></div>
+  <div class="gate-panel r"><div class="gate-art"></div></div>
+  <div class="bfi-dust" id="bfiDust" aria-hidden="true"></div>
+  <div class="gate-seal" aria-hidden="true"><span class="mono"></span></div>
+
+  <div class="cover">
+    <div class="cover-top">
+      <span class="mono fi d1" role="img" aria-label="T and H monogram"></span>
+      <p class="fi d1">A celebration of love &amp; family</p>
+    </div>
+    <div class="cover-art fi d2"><img src="assets/blue-floral-couple-cutout.png" alt="The couple standing beneath a mandap" width="634" height="814" decoding="async"></div>
+    <div class="cover-bottom">
+      <h1 class="cover-names fi d3" id="bfiCoverNames"><span id="cvG"></span><i>&amp;</i><span id="cvB"></span></h1>
+      <p class="cover-date fi d3" id="cvDate"></p>
+      <button class="cover-open fi d4" id="bfiOpen" type="button" aria-label="Open the invitation">OPEN INVITATION</button>
+    </div>
+  </div>
+</div>
+
+<!-- ================= MAIN INVITATION ================= -->
+<main class="bfi-main" id="bfiMain">
+
+  <section class="bfi-sec bfi-welcome" id="bfiWelcome" tabindex="-1" aria-labelledby="bfiInviteH">
+    <span class="mono mono-sm rv" role="img" aria-label="T and H monogram"></span>
+    <p class="pa rv" id="gurOpen"></p>
+    <p class="pa rv" id="gurVerse" style="font-size:.95rem"></p>
+    <h2 class="welcome-grand rv" id="bfiInviteH"></h2>
+    <p class="welcome-text rv">Request the pleasure of your company to grace the auspicious occasion of the wedding ceremony of their loving Grand Son</p>
+    <div class="rv">
+      <p class="person" id="wG"></p>
+      <p class="parents" id="wGp"></p>
+      <p class="script with">with</p>
+      <p class="person" id="wB"></p>
+      <p class="parents" id="wBp"></p>
+    </div>
+  </section>
+
+  <section class="bfi-sec" id="bfiCouple" aria-labelledby="bfiCoupleH">
+    <p class="eyebrow rv" id="bfiCoupleH">The Wedding Of</p>
+    <div class="couple-names rv"><p class="person" id="cG"></p><p class="couple-amp">&amp;</p><p class="person" id="cB"></p></div>
+    <p class="serif-it rv">Two families, one beginning</p>
+    <div class="bfi-div rv" aria-hidden="true"><span class="gem"></span><span class="mono"></span></div>
+  </section>
+
+  <section class="bfi-sec" id="bfiEvents" aria-labelledby="bfiEventsH">
+    <p class="eyebrow rv">The days around us</p>
+    <h2 class="h2 rv" id="bfiEventsH" style="margin-top:.6rem">Golden moments</h2>
+    <div class="bfi-div rv" aria-hidden="true"><span class="gem"></span></div>
+    <ol class="events" id="bfiEventList"></ol>
+  </section>
+
+  <section class="bfi-sec" id="bfiDay" aria-labelledby="bfiDayH">
+    <div class="bfi-div rv" aria-hidden="true"><span class="gem"></span><span class="mono"></span></div>
+    <p class="eyebrow rv">The main celebration</p>
+    <h2 class="h2 rv" id="bfiDayH" style="margin-top:.6rem">The Wedding Day</h2>
+    <p class="day-date rv" id="dayDate"></p>
+    <ol class="timeline rv" id="bfiTimeline"></ol>
+    <p class="eyebrow count-title rv">Counting down to the Anand Karaj</p>
+    <div class="cd rv" id="bfiCd" role="timer" aria-live="off"></div>
+    <p class="serif-it rv" id="cdDone" hidden>The blessed day is here.</p>
+  </section>
+
+  <section class="bfi-sec" id="bfiRsvp" aria-labelledby="bfiRsvpH">
+    <div class="bfi-div rv" aria-hidden="true"><span class="gem"></span><span class="mono"></span></div>
+    <p class="eyebrow rv">A Cordial Invitation From</p>
+    <h2 class="fam-name rv" id="famMain"></h2>
+    <p class="fam-lines rv" id="famLines"></p>
+    <h2 class="h2 rv" id="bfiRsvpH">RSVP</h2>
+    <p class="serif-it rv" style="margin-top:.5rem">Kindly reach out to our family.</p>
+    <ul class="rsvp-names rv" id="rsvpNames"></ul>
+    <ul class="rsvp-phones rv" id="rsvpPhones"></ul>
+  </section>
+
+  <footer class="bfi-sec bfi-close" id="bfiClose" aria-labelledby="bfiThanks">
+    <span class="mono mono-lg rv" role="img" aria-label="T and H monogram"></span>
+    <p class="eyebrow rv">With love and blessings</p>
+    <h2 class="thanks rv" id="bfiThanks">Harjasjot &amp; Taranpreet</h2>
+    <div class="wbcf rv"><small>W.B.C.F.</small><span id="wb1"></span><span id="wb2"></span></div>
+    <p class="foot-date rv">24–25 January 2027 · Mohali</p>
+  </footer>
+</main>
+
+<nav class="bfi-nav" id="bfiNav" aria-label="Invitation sections">
+  <a href="#bfiWelcome">Invitation</a><a href="#bfiEvents">Events</a><a href="#bfiDay">Wedding Day</a><a href="#bfiRsvp">RSVP</a>
+  <span class="sep" aria-hidden="true"></span>
+  <button id="bfiMusic" type="button" aria-pressed="false" aria-label="Play music" hidden>
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 18V6l10-2v12"/><circle cx="7" cy="18" r="2.4" fill="currentColor"/><circle cx="17" cy="16" r="2.4" fill="currentColor"/><path class="off" d="M3 3l18 18" stroke-width="1.8"/></g></svg>
+  </button>
+</nav>
+
+<script>
+/* ==========================================================================
+   Wedding data — copied unchanged from the original project's config.js.
+   Edit here only for this page; the original invitation is unaffected.
+   ========================================================================== */
+(function(){
+"use strict";
+var W={
+  countdownTarget:"2027-01-24T09:30:00+05:30",
+  musicFile:"assets/music.mp3",
+  monogramFile:"assets/monogram-gold.png",
+  groom:{name:"Harjasjot Singh",parents:"S/o Sdn. Paramjit Kaur & S. Satwinder Singh"},
+  bride:{name:"Taranpreet Kaur",parents:"D/o Sdn. Paramjit Kaur & S. Baljinder Singh of Mohali"},
+  gurbani:{opening:"ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥",verse:"ਸਤਿਗੁਰ ਦਾਤੇ ਕਾਜ ਰਚਾਇਆ ਅਪਣੀ ਮੇਹਰ ਕਰਾਈ। ਦਾਸਾਂ ਕਾਰਜ ਆਪ ਸਵਾਰੇ ਇਹ ਉਸ ਦੀ ਵਡਿਆਈ ॥"},
+  grandparents:"Sardarni Sawinder Kaur & Sardar Hari Singh",
+  coverDate:"24–25 JANUARY 2027",
+  venues:{
+    gurdwara:{name:"Gurdwara Sahibwara Sahib",address:"Phase-5, Mohali",query:"Gurdwara Sahibwara Sahib, Phase-5, Mohali"},
+    arista:{name:"Hotel Arista",address:"Airport Road, Kharar",query:"Hotel Arista, Airport Road, Kharar"},
+    romania:{name:"The Grand Romania",address:"Landran-Banur Road, Near IT Chowk, Mohali",query:"The Grand Romania, Landran-Banur Road, Near IT Chowk, Mohali"},
+    club:{name:"The Mohali Club",address:"Phase XI, Sector-65, Mohali",query:"The Mohali Club, Phase XI, Sector-65, Mohali"}
+  },
+  events:[
+    {title:"Bhog Shri Akhand Path Sahib",date:"2027-01-20",items:[["Bhog Shri Akhand Path Sahib","11:00 AM"],["Kirtan","11:30 AM – 12:30 PM"],["Lunch","1:00 PM"]],venues:[["gurdwara"]]},
+    {title:"Jaggo & Cocktail",date:"2027-01-22",items:[["Jaggo & Cocktail","6:00 PM onwards"]],venues:[["arista"]]},
+    {title:"Wedding Day",date:"2027-01-24",items:[["Sehra Bandi","8:00 AM"],["Departure of Barat","9:00 AM"],["Anand Karaj","9:30 AM"],["Welcome of Newly Wed Couple","11:30 AM"]],venues:[["gurdwara","Anand Karaj venue"],["romania","Welcome venue"]]},
+    {title:"Reception",date:"2027-01-25",items:[["Reception","6:30 PM onwards"]],venues:[["club"]]}
+  ],
+  dayDate:"2027-01-24",
+  dayItems:[["8:00 AM","Sehra Bandi"],["9:00 AM","Departure of Barat"],["9:30 AM","Anand Karaj"],["11:30 AM","Welcome of Newly Wed Couple"]],
+  family:["Sdn. Paramjit Kaur & S. Satwinder Singh","H. No. 1696, Phase-5","Sector-59, Mohali Distt. SAS Nagar"],
+  phones:[{d:"98767-76925",tel:"+919876776925",wa:"919876776925"},{d:"98729-96909",tel:"+919872996909",wa:"919872996909"},{d:"+1 559-385-8497 (USA)",tel:"+15593858497",wa:"15593858497"}],
+  rsvp:["Satwinder Singh","Manjinder Singh","Kanwaljot Singh","All Alwadhi Family"],
+  wbcf:["Bajwa Family","Bakshi Family"]
+};
+
+var root=document.documentElement, $=function(id){return document.getElementById(id)};
+var reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var WD=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    MO=["January","February","March","April","May","June","July","August","September","October","November","December"];
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function ord(n){var s=["th","st","nd","rd"],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])}
+function fd(iso){var p=iso.split("-"),d=new Date(Date.UTC(+p[0],+p[1]-1,+p[2]));return WD[d.getUTCDay()]+", "+ord(d.getUTCDate())+" "+MO[d.getUTCMonth()]+" "+p[0]}
+function maps(q){return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q)}
+function btn(label,href,aria){var a=el("a","btn sm",label);a.href=href;if(/^https?:/.test(href)){a.target="_blank";a.rel="noopener noreferrer"}if(aria)a.setAttribute("aria-label",aria);return a}
+
+/* ----- text content ----- */
+function fill(){
+  $("cvG").textContent=W.groom.name;$("cvB").textContent=W.bride.name;$("cvDate").textContent=W.coverDate;
+  $("gurOpen").textContent=W.gurbani.opening;$("gurVerse").textContent=W.gurbani.verse;
+  $("bfiInviteH").textContent=W.grandparents;
+  $("wG").textContent=$("cG").textContent=W.groom.name;$("wGp").textContent=W.groom.parents;
+  $("wB").textContent=$("cB").textContent=W.bride.name;$("wBp").textContent=W.bride.parents;
+  $("famMain").textContent=W.family[0];$("famLines").textContent=W.family.slice(1).join("\n");
+  W.rsvp.forEach(function(n){$("rsvpNames").appendChild(el("li","",n))});
+  $("wb1").textContent=W.wbcf[0];$("wb2").textContent=W.wbcf[1];
+  $("dayDate").textContent=fd(W.dayDate);
+
+  var ol=$("bfiEventList");
+  W.events.forEach(function(ev){
+    var li=el("li","ev rv");
+    li.appendChild(el("p","ev-date",fd(ev.date)));
+    li.appendChild(el("h3","",ev.title));
+    var ul=el("ul","rows");
+    ev.items.forEach(function(i){var r=el("li");r.appendChild(el("span","",i[0]));r.appendChild(el("span","lead"));r.appendChild(el("span","t",i[1]));ul.appendChild(r)});
+    li.appendChild(ul);
+    ev.venues.forEach(function(ref){
+      var v=W.venues[ref[0]],d=el("div","venue");
+      if(ref[1])d.appendChild(el("em","",ref[1]));
+      d.appendChild(el("b","",v.name));d.appendChild(el("span","",v.address));
+      d.appendChild(btn("Directions",maps(v.query),"Open "+v.name+" in Google Maps"));
+      li.appendChild(d);
+    });
+    ol.appendChild(li);
+  });
+
+  var tl=$("bfiTimeline");
+  W.dayItems.forEach(function(i){var li=el("li");li.appendChild(el("b","",i[0]));li.appendChild(el("span","",i[1]));tl.appendChild(li)});
+
+  var rp=$("rsvpPhones");
+  W.phones.forEach(function(p){
+    var li=el("li","ph");li.appendChild(el("span","num",p.d));
+    var a=el("div","acts");
+    a.appendChild(btn("Call","tel:"+p.tel,"Call "+p.d));
+    a.appendChild(btn("WhatsApp","https://wa.me/"+p.wa,"WhatsApp "+p.d));
+    li.appendChild(a);rp.appendChild(li);
+  });
+}
+
+/* ----- countdown ----- */
+var cdT=new Date(W.countdownTarget).getTime(),cdN={};
+function buildCd(){
+  var g=$("bfiCd");
+  [["days","Days"],["hours","Hours"],["minutes","Minutes"],["seconds","Seconds"]].forEach(function(k){
+    var d=el("div"),b=el("b","","0");d.appendChild(b);d.appendChild(el("span","",k[1]));g.appendChild(d);cdN[k[0]]=b});
+  tick();
+}
+function tick(){
+  var ms=cdT-Date.now(),done=ms<=0;if(done)ms=0;
+  var s=Math.floor(ms/1000),v={days:Math.floor(s/86400),hours:Math.floor(s%86400/3600),minutes:Math.floor(s%3600/60),seconds:s%60};
+  for(var k in v){var x=k==="days"?String(v[k]):("0"+v[k]).slice(-2);if(cdN[k].textContent!==x)cdN[k].textContent=x}
+  $("bfiCd").hidden=done;$("cdDone").hidden=!done;
+}
+
+/* ----- monogram: only shown if the PNG exists (so there are never empty gold boxes) ----- */
+(function(){
+  var im=new Image();
+  im.onload=function(){
+    root.style.setProperty("--mono-url","url('"+W.monogramFile+"')");
+    root.style.setProperty("--mono-ar",im.naturalWidth+" / "+im.naturalHeight);
+    root.classList.add("mono-ok");
+  };
+  im.src=W.monogramFile;
+})();
+
+/* ----- ambient gold dust on the cover ----- */
+function dust(){
+  if(reduced)return;
+  var box=$("bfiDust"),n=window.innerWidth<600?12:20;
+  for(var i=0;i<n;i++){
+    var s=document.createElement("i"),z=3+Math.random()*5;
+    s.style.cssText="left:"+(Math.random()*100)+"%;width:"+z+"px;height:"+z+"px;animation-duration:"+(14+Math.random()*14)+"s;animation-delay:-"+(Math.random()*20)+"s;--dx:"+((Math.random()-.5)*60)+"px";
+    box.appendChild(s);
+  }
+}
+
+/* ----- music (starts only after the visitor's click) ----- */
+var audio=null,playing=false,musicOk=true;
+function musicUi(){var m=$("bfiMusic");m.setAttribute("aria-pressed",String(playing));m.setAttribute("aria-label",playing?"Pause music":"Play music")}
+function initMusic(){
+  try{
+    audio=new Audio();audio.loop=true;audio.preload="none";audio.volume=.5;
+    audio.addEventListener("error",function(){musicOk=false;playing=false;$("bfiMusic").hidden=true;$("bfiNav").classList.remove("has-music")});
+    audio.addEventListener("canplay",function(){if(musicOk){$("bfiMusic").hidden=false;$("bfiNav").classList.add("has-music")}});
+    audio.src=W.musicFile;
+  }catch(e){musicOk=false}
+}
+function startMusic(){
+  if(!audio||!musicOk)return;
+  audio.load();
+  var p;try{p=audio.play()}catch(e){return}
+  if(p&&p.then)p.then(function(){playing=true;musicUi()}).catch(function(){playing=false;musicUi()});
+}
+function toggleMusic(){
+  if(!audio||!musicOk)return;
+  if(playing){audio.pause();playing=false;musicUi()}else startMusic();
+}
+
+/* ----- gate opening ----- */
+var opened=false;
+function openGate(after){
+  if(opened){if(after)after();return}
+  opened=true;
+  var gate=$("bfiGate"),btnO=$("bfiOpen");btnO.disabled=true;
+  startMusic();
+  window.scrollTo(0,0);
+  if(reduced){
+    gate.classList.add("go");root.classList.add("bfi-reveal");
+    setTimeout(function(){finish(after)},250);return;
+  }
+  gate.classList.add("go");                                  /* button + cover fade, seal appears */
+  setTimeout(function(){gate.classList.add("parting")},700); /* seal lifts, panels swing open */
+  setTimeout(function(){root.classList.add("bfi-reveal")},1300);
+  setTimeout(function(){finish(after)},2900);
+}
+function finish(after){
+  $("bfiGate").hidden=true;
+  root.classList.remove("bfi-locked");root.classList.add("bfi-open");
+  window.scrollTo(0,0);
+  if(after)after();else $("bfiWelcome").focus({preventScroll:true});
+}
+
+/* ----- reveal on scroll ----- */
+function reveal(){
+  var els=document.querySelectorAll(".rv");
+  root.classList.add("bfi-js");
+  if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15});
+  els.forEach(function(e){io.observe(e)});
+}
+
+/* ----- nav highlight ----- */
+function navSpy(){
+  var links=[].slice.call(document.querySelectorAll("#bfiNav a")),map={};
+  links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a});
+  if(!("IntersectionObserver" in window))return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){links.forEach(function(a){a.removeAttribute("aria-current")});if(map[e.target.id])map[e.target.id].setAttribute("aria-current","true")}
+  })},{rootMargin:"-45% 0px -50% 0px"});
+  Object.keys(map).forEach(function(id){io.observe($(id))});
+}
+
+function init(){
+  root.classList.add("bfi-locked");
+  fill();buildCd();dust();initMusic();reveal();navSpy();
+  $("bfiOpen").addEventListener("click",function(){openGate()});
+  $("bfiMusic").addEventListener("click",toggleMusic);
+  $("bfiSkip").addEventListener("click",function(e){
+    if(opened)return;e.preventDefault();
+    openGate(function(){$("bfiWelcome").scrollIntoView();$("bfiWelcome").focus({preventScroll:true})});
+  });
+  setInterval(function(){if(!document.hidden&&opened)tick()},1000);
+}
+init();
+})();
+</script>
+</body>
+</html>
